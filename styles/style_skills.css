@@ -1,0 +1,28 @@
+.title {
+    font-size: 2.5rem;
+    font-weight: bolder;
+    text-align: start;
+    margin: 200px 0 20px 150px;
+}
+
+span{
+    color: rgb(94, 15, 168);
+}
+
+tr th{
+    font-size: 20px;
+    padding: 15px 30px;
+}
+
+tr td{
+    padding: 0 0 0 120px;
+    text-align: justify;
+}
+
+tr td:first-child{
+    padding: 0 0 0 140px;
+}
+
+tr td:last-child{
+    padding: 0 0 0 250px;
+}

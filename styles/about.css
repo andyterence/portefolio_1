@@ -1,0 +1,100 @@
+h1{
+    font-size: 48px;
+    margin: 0 0 0 20px;
+    font-weight: bolder;
+}
+
+main{
+    font-size: 20px;
+    margin: 90px 0 0 0;
+}
+
+div p{
+    margin: 10px 0 20px 0;
+    color: gray;
+}
+
+.ligne{
+    display: flex;
+}
+
+.intro_about{
+    margin: 0 0 0 20px;
+}
+
+.baton{
+    width: 6px;
+    height: 40px;
+    /* padding: 10px 20px; */
+    background-color: rgb(117, 23, 205);
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 10px 0 15px;
+}
+
+#info{
+    display: flex;
+    flex-direction: row;
+    /* justify-content: space-around; */
+    margin: 70px 0 0 0;
+    font-weight: bold;
+    width: 100%;
+}
+
+#info .info-1{
+    width: 10%;
+    margin: 0 0 0 350px;
+}
+
+.info-1 article{
+    margin: 40px 0 0 0;
+}
+
+#info .info-2{
+    width: 50%;
+    margin: 0 350px 0 90px;
+}
+
+.info-2 article{
+    margin: 40px 00px 0 0;
+}
+
+#box{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    /* margin: 50px 0 0 0; */
+}
+
+.box-1{
+    margin-left: 50px;
+    width: 400px;
+    height: 250px;
+    background-color: gray;
+    border-radius: 20px;
+    position: relative;
+}
+
+.box-1 img{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.box-2{
+    width: 970px;
+    height: 250px;
+    background-color: gray;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.box-2 img{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 200px;
+    transform: translate(-50%, -50%);
+}
